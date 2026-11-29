@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Raylib C++ Ball vs Seesaw/Raylib C++ Ball vs Seesaw.vcxproj" />
+</Solution>
